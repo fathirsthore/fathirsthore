@@ -31,6 +31,10 @@ const fathir = {
 
 ## ⚡ Skills & Stack
 
+<p align="center">
+  <img src="./assets/skills.svg" width="100%" alt="Animasi skill dan stack"/>
+</p>
+
 <div align="center">
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
