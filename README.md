@@ -32,7 +32,7 @@ const fathir = {
 ## ⚡ Skills & Stack
 
 <p align="center">
-  <img src="./assets/skills.svg" width="100%" alt="Animasi skill dan stack"/>
+  <img src="./assets/skills.svg" width="600" alt="Animasi skill dan stack"/>
 </p>
 
 <div align="center">
