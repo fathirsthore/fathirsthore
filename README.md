@@ -2,16 +2,7 @@
 
 <div align="center">
 
-```
-███████╗ █████╗ ████████╗██╗  ██╗██╗██████╗ 
-██╔════╝██╔══██╗╚══██╔══╝██║  ██║██║██╔══██╗
-█████╗  ███████║   ██║   ███████║██║██████╔╝
-██╔══╝  ██╔══██║   ██║   ██╔══██║██║██╔══██╗
-██║     ██║  ██║   ██║   ██║  ██║██║██║  ██║
-╚═╝     ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝
-```
-
-### `> Indonesian Developer 🇮🇩`
+<img src="./assets/header.svg" width="100%" alt="Fathir Sthore – Indonesian Developer"/>
 
 *Building & selling Telegram bots, WhatsApp bots, Flutter apps, and web tools.*
 
@@ -62,6 +53,14 @@ const fathir = {
 </p>
 ---
 
+## 🏅 Badges
+
+<p align="center">
+  <img src="./assets/badge-codex.png" width="150" alt="OpenAI Academy: Get started with Codex"/>
+</p>
+
+---
+
 ## 🚀 Featured Projects
 
 <div align="center">
@@ -94,7 +93,7 @@ const fathir = {
 
 > **DM langsung atau kunjungi store:**
 
-[![Order Now](https://img.shields.io/badge/💬_Order_via_Telegram-@fathirsthore2-2CA5E0?style=for-the-badge)](https://t.me/fathirsthore)
+[![Order Now](https://img.shields.io/badge/💬_Order_via_Telegram-@fathirsthore-2CA5E0?style=for-the-badge)](https://t.me/fathirsthore)
 [![Visit Store](https://img.shields.io/badge/🛍️_Fathir_Code_Store-fathirsthore.my.id-0A66C2?style=for-the-badge)](https://fathirsthore.my.id)
 
 </div>
