@@ -63,6 +63,12 @@ const fathir = {
   <img src="./assets/badge-codex.png" width="150" alt="OpenAI Academy: Get started with Codex"/>
 </p>
 
+<p align="center">
+  <a href="https://academy.claude.com/verify/bc80d9f7712facfc032c1a96748e5f43" target="_blank" rel="noopener"><img src="./assets/claude-101.png" width="260" alt="Badge Claude Academy: Claude 101"></a>
+  <a href="https://academy.claude.com/verify/eb1a199a1f0b16e8b27dbdbcf2f08652" target="_blank" rel="noopener"><img src="./assets/claude-code-101.png" width="260" alt="Badge Claude Academy: Claude Code 101"></a>
+  <a href="https://academy.claude.com/verify/2fec3a8cfe13321fd723189418330e3b" target="_blank" rel="noopener"><img src="./assets/ai-fluency.png" width="260" alt="Badge Claude Academy: AI Fluency: Framework and Foundations"></a>
+</p>
+
 ---
 
 ## 🚀 Featured Projects
