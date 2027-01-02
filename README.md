@@ -55,6 +55,7 @@ const fathir = {
 <p align="center">
   <img src="./assets/characters.svg" width="420"/>
 </p>
+
 ---
 
 ## 🏅 Badges
